@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星穹旅驿 · Chaos Survival Project — Minecraft 插件与模组生态</title>
+<meta name="description" content="星穹旅驿（Chaos Survival Project）开发的 Minecraft 插件与模组合集：服务端插件、Fabric 客户端模组、双端配合系统。提供 GitHub 源码、Modrinth 下载与 MC百科词条。">
+<meta name="keywords" content="星穹旅驿,ChaosSurvivalProject,Minecraft插件,Minecraft模组,Purpur插件,Fabric模组,小地图,气象系统,阵营,附魔,RPG">
+<meta property="og:title" content="星穹旅驿 · Chaos Survival Project">
+<meta property="og:description" content="为 Minecraft 打造开放、免费、高质量的插件与模组生态。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chaossurvivalproject.github.io/">
+<meta property="og:site_name" content="星穹旅驿 Chaos Survival Project">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://chaossurvivalproject.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星穹旅驿 Chaos Survival Project",
+  "url": "https://chaossurvivalproject.github.io/",
+  "description": "Minecraft 插件与模组开发团队",
+  "sameAs": [
+    "https://github.com/ChaosSurvivalProject",
+    "https://modrinth.com/organization/chaossurvivalproject"
+  ]
+}
+</script>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark">🌌</span>
+    <span class="brand-text">星穹旅驿<small>Chaos Survival Project</small></span>
+  </a>
+  <nav>
+    <a href="#projects" class="zh">项目</a><a href="#projects" class="en">Projects</a>
+    <a href="#download" class="zh">下载</a><a href="#download" class="en">Download</a>
+    <a href="https://github.com/ChaosSurvivalProject" target="_blank" rel="noopener">GitHub</a>
+    <button id="langBtn" title="Switch language">中 / EN</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">✦ Open Source · Free · Community Driven ✦</div>
+      <h1>
+        <span class="zh">星穹旅驿</span>
+        <span class="en">Chaos Survival Project</span>
+      </h1>
+      <p class="tagline zh">为每一个 Minecraft 世界，注入独特的灵魂。<br>开源、免费、持续进化的插件与模组生态。</p>
+      <p class="tagline en">Give every Minecraft world its own soul.<br>An open-source, free, ever-evolving plugin &amp; mod ecosystem.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#projects"><span class="zh">浏览全部项目</span><span class="en">Browse all projects</span> →</a>
+        <a class="btn ghost" href="https://github.com/ChaosSurvivalProject" target="_blank" rel="noopener">⭐ GitHub</a>
+        <a class="btn ghost" href="https://modrinth.com/organization/chaossurvivalproject" target="_blank" rel="noopener">Download on Modrinth</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><div class="num">20<span>+</span></div><div class="lbl zh">插件与模组</div><div class="lbl en">Plugins &amp; Mods</div></div>
+    <div class="stat"><div class="num">24</div><div class="lbl zh">Modrinth 项目</div><div class="lbl en">Modrinth Projects</div></div>
+    <div class="stat"><div class="num">3</div><div class="lbl zh">平台同步发布</div><div class="lbl en">Platforms</div></div>
+    <div class="stat"><div class="num">100<span>%</span></div><div class="lbl zh">开源免费</div><div class="lbl en">Open &amp; Free</div></div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-title">
+      <h2 class="zh">项目全景</h2><h2 class="en">Our Projects</h2>
+      <p class="zh">从服务端玩法到客户端渲染，从阵营经济到真实物理——全部开源。</p>
+      <p class="en">From server gameplay to client rendering, factions to realistic physics — all open source.</p>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="🔍  搜索项目 / Search projects...">
+      <div class="filters">
+        <button class="filter active" data-f="all"><span class="zh">全部</span><span class="en">All</span></button>
+        <button class="filter" data-f="server"><span class="zh">服务端</span><span class="en">Server</span></button>
+        <button class="filter" data-f="cs"><span class="zh">双端</span><span class="en">Client+Server</span></button>
+        <button class="filter" data-f="client"><span class="zh">客户端</span><span class="en">Client</span></button>
+      </div>
+    </div>
+    <section class="cat-section" id="cat-server">
+      <div class="cat-head">
+        <h2><span>🖥️</span> <span class="zh">服务端插件</span><span class="en">Server Plugins</span></h2>
+        <p class="zh">装在 Paper / Purpur / Velocity 上，玩家用原版客户端即可体验</p>
+        <p class="en">Install on Paper / Purpur / Velocity; vanilla clients work out of the box</p>
+      </div>
+      <div class="grid">
+      <article class="card" data-cat="server" data-name="customdeathmessage 个性化死亡播报">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>CustomDeathMessage</h3>
+        <div class="zh-name">个性化死亡播报</div>
+        <p class="desc zh">替换原版死亡消息，用 MiniMessage 富文本按死因分类播报（PVP / 怪物 / 环境），支持广播范围控制、死亡音效、击杀者连杀称号、首杀播报；附带三种 PDC 卷轴（护身免掉落 / 回城 / 回溯死亡点）和每日签到领奖。纯服务端，基岩玩家经 Geyser 可获完整体验。</p>
+        <p class="desc en">Replaces vanilla death messages with MiniMessage-rich, cause-categorized broadcasts (PVP / mob / environmental). Features broadcast scope control, death sounds, killer streak titles, first-blood announcements, plus three PDC-based scrolls (protect / town / recall) and a daily check-in reward system. Server-only; Bedrock players via Geyser get full functionality.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/CustomDeathMessage" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-custom-death-messages" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="infohud 实时信息HUD">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>InfoHUD</h3>
+        <div class="zh-name">实时信息HUD</div>
+        <p class="desc zh">纯服务端信息栏插件。底部 ActionBar 显示游戏时间、现实时间、时段、世界日期/季节、当前生物群系及切换提示；顶部 BossBar 显示 180° 罗盘刻度；另有受击血条。原版客户端即可看到全部信息，无需装 mod。</p>
+        <p class="desc en">Server-only HUD plugin. Bottom ActionBar shows game time, real-world time, day phase, world date/season, current biome and biome-change notices; top BossBar shows a 180° compass; plus mob health bars on hit. Vanilla clients see everything with no mod installed.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/InfoHUD" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-infohud" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="improvedfactions 轻量高性能阵营">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>ImprovedFactions</h3>
+        <div class="zh-name">轻量高性能阵营</div>
+        <p class="desc zh">从上游 ToberoCat/ImprovedFactions 移植的轻量高性能阵营插件，提供创建/管理阵营、领地、关系（同盟/敌对）、主页、力量值、阵营聊天等；高度可配置。</p>
+        <p class="desc en">A lightweight, high-performance faction plugin forked from upstream ToberoCat/ImprovedFactions. Offers faction creation/management, claims, relations (ally/enemy), homes, power, faction chat, etc. Highly configurable.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/ImprovedFactions" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-improved-factions" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="mcmmo RPG技能系统">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>mcMMO</h3>
+        <div class="zh-name">RPG技能系统</div>
+        <p class="desc zh">经典 RPG 模组（插件形态）副本，新增 14 项可训练技能（挖矿、采药、伐木、战斗、钓鱼、炼药等），带等级、经验、能力激活与队伍系统，配置高度灵活。</p>
+        <p class="desc en">Classic RPG plugin copy adding 14 trainable skills (mining, herbalism, woodcutting, combat, fishing, smelting, etc.) with levels, XP, ability activation and parties. Highly configurable.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/mcMMO" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="starenchant 星穹旅驿扩展附魔">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>StarEnchant</h3>
+        <div class="zh-name">星穹旅驿扩展附魔</div>
+        <p class="desc zh">双层附魔体系插件。第一层把原版附魔等级上限解锁到自定义值；第二层为 60 种自定义附魔（8 大类），数据存于物品 PDC，效果由服务端事件驱动，**Java 与基岩（Geyser）两端真实生效，零客户端下发**。含锻造台/附魔台/阵营商店/掉落/钓鱼/活动六种获取途径与铁砧合并逻辑。</p>
+        <p class="desc en">Dual-layer enchantment plugin. Layer 1 raises vanilla enchant level caps to configured values; Layer 2 adds 60 custom enchantments (8 categories) stored in item PDC with server-side event-driven effects — **works for both Java and Bedrock (Geyser) with zero client-side downloads**. Includes six acquisition paths (smithing table, enchanting table, faction shop, drops, fishing, events) and anvil merge logic.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/StarEnchant" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-star-enchant" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="starfaction 星穹旅驿阵营选择">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>StarFaction</h3>
+        <div class="zh-name">星穹旅驿阵营选择</div>
+        <p class="desc zh">只做「阵营选择」的服务端插件：黎明/暮夜双阵营，进服累计在线后弹选择窗（Java 聊天按钮 / 基岩 Geyser 表单），选完立即发基础物资、劣势方人数补偿、写库并打上身份四层（名牌/Tab/聊天前缀/发光轮廓），按所在世界时间施加昼夜 buff。零依赖、零外联。</p>
+        <p class="desc en">Server plugin focused solely on faction selection: Dawn/Dusk factions. After accumulated online time, shows a choice UI (Java clickable chat / Bedrock Geyser form). On choosing, grants starter kit, population-balance compensation, writes DB, applies four identity layers (nametag/Tab/chat prefix/glow), and applies day/night buffs by world time. Zero deps, zero outbound network.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/StarFaction" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-star-faction" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="starinn 星穹旅驿新手引导">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>StarInn</h3>
+        <div class="zh-name">星穹旅驿新手引导</div>
+        <p class="desc zh">单插件融合版新手引导。Java 玩家用 BossBar 逐字台词，基岩玩家用 ActionBar + 表单/聊天选项，行为一致；进度 SQLite 持久化；内置 HTTP 服务下发自带彩色立绘的资源包（端口全可配、零硬编码、零对外请求）。启动逐项自检并自动降级，绝不卡住玩家。</p>
+        <p class="desc en">All-in-one newcomer onboarding plugin. Java players get BossBar typewriter dialogue, Bedrock players get ActionBar + forms/chat options with consistent behavior. Progress persisted in SQLite. Built-in HTTP server serves a resource pack with bundled colored portraits (fully configurable port, zero hardcoded values, zero outbound requests). Startup self-check with graceful degradation, never blocks players.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/StarInn" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-star-inn" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="starchat 跨服聊天互通">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>StarChat</h3>
+        <div class="zh-name">跨服聊天互通</div>
+        <p class="desc zh">装在 Velocity 代理上的跨服聊天插件。玩家发言在所有后端服可见并显示来源服务器中文名；可在「全服 / 单服」频道切换，支持经 Geyser 接入的基岩玩家。数据库（SQLite/MySQL）驱动已打进 jar，零外部依赖，数据库不可用时降级为内存存储。</p>
+        <p class="desc en">Cross-server chat plugin installed on the Velocity proxy. Player messages are visible on all backend servers with the source server&#x27;s Chinese display name. Players switch between global/local channels; supports Bedrock players via Geyser. DB drivers (SQLite/MySQL) are shaded into the jar (zero external deps); falls back to in-memory storage if DB is unavailable.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/StarChat" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-star-chat" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="airdroppro 定时空投">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>AirdropPro</h3>
+        <div class="zh-name">定时空投</div>
+        <p class="desc zh">面向 Paper/Purpur 1.21.x 的轻量定时空投插件。每天可配多个时间点（默认 10:00 / 20:00）在主世界随机安全地点投放补给箱，三档稀有度按权重随机，含倒计时广播、落地光柱、自动消失与坐标广播。零运行时依赖、零外联。</p>
+        <p class="desc en">Lightweight scheduled airdrop plugin for Paper/Purpur 1.21.x. Drops supply crates at configurable daily times (default 10:00 / 20:00) at random safe locations in the overworld. Three rarity tiers by weight, countdown broadcasts, landing beacon, auto-despawn and coordinate broadcast. Zero runtime deps, zero outbound network.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/AirdropPro" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-airdrop-pro" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="survivalstates 生存状态">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>SurvivalStates</h3>
+        <div class="zh-name">生存状态</div>
+        <p class="desc zh">面向 Purpur 1.21.1 的生存状态插件。提供 0–100 连续状态量表（水分、疲劳、体感温度、活动量、休息质量），用 BossBar + 物品模型 + 音效呈现，含强制睡眠机制（不接管原版昼夜）。纯 API、零 NMS、零运行依赖，带 SHA-256+Ed25519 双重验证的自动更新（外部守护替换 JAR）。</p>
+        <p class="desc en">Survival-state plugin for Purpur 1.21.1. Provides 0–100 continuous meters (hydration, fatigue, perceived temperature, activity, rest quality) shown via BossBar + item models + sounds, with a forced-sleep mechanism (does not take over vanilla day/night). Pure API, zero NMS, zero runtime deps. Auto-update with SHA-256 + Ed25519 verification (external daemon replaces the JAR).</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/SurvivalStates" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-survival-states" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="sky-resource-guard 资源治理保护">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>sky-resource-guard</h3>
+        <div class="zh-name">资源治理保护</div>
+        <p class="desc zh">面向 Purpur 1.21.11 的开源、插件式、AI 辅助资源治理平台。当前为实验性 P1.1 **只读 SHADOW 插件**：tick/MSPT 观测、证据相关器、带迟滞的保护状态机、动作网关（能力→权限→依赖→dry-run→租约→快照→执行→验证→审计→回滚）、追加式哈希链审计日志、掉落物状态机、SPI 与 AI Skill 自动适配。**默认 OBSERVE_ONLY，不触发任何自动动作，尚未在真实服务端加载验证。**</p>
+        <p class="desc en">Open-source, pluggable, AI-assisted resource governance platform for Purpur 1.21.11. Currently experimental P1.1 **read-only SHADOW plugin**: tick/MSPT observation, evidence correlator, hysteretic protection state machine, action gateway (capability→permission→deps→dry-run→lease→snapshot→execute→verify→audit→rollback), append-only hash-chain audit log, dropped-item state machine, SPI and AI Skill auto-adaptation. **Defaults to OBSERVE_ONLY, triggers no automatic actions, not yet validated on a real server.**</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/sky-resource-guard" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-sky-resource-guard" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="server" data-name="update-gate 版本门禁更新">
+        <div class="card-top">
+          <span class="card-icon">🖥️</span>
+          <span class="badge" data-i18n-cat="server">服务端插件</span>
+        </div>
+        <h3>update-gate</h3>
+        <div class="zh-name">版本门禁更新</div>
+        <p class="desc zh">更新模块的 Paper 服务端部分。实现「版本门禁（唯一真相源）→ 多加速源竞速下载 → sha256+Ed25519 校验 → 原子替换/回滚」完整链路，默认每周四 12:00 检查更新。仓库另含 Android 客户端（Kotlin，不属于游戏插件）与 AI Skill 模板。</p>
+        <p class="desc en">The Paper server component of an update module. Implements the full chain: &quot;version gate (single source of truth) → multi-mirror racing download → sha256+Ed25519 verification → atomic replace/rollback&quot;, checking for updates weekly by default. The repo also contains an Android client (Kotlin, not a game plugin) and an AI Skill template.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/update-gate" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-update-gate" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="cat-section" id="cat-cs">
+      <div class="cat-head">
+        <h2><span>🔗</span> <span class="zh">双端配合</span><span class="en">Client + Server</span></h2>
+        <p class="zh">服务端插件 + Fabric 客户端模组协同，带来完整沉浸体验</p>
+        <p class="en">Server plugin + Fabric client mod working together for the full experience</p>
+      </div>
+      <div class="grid">
+      <article class="card" data-cat="cs" data-name="nation realm 国家领土系统">
+        <div class="card-top">
+          <span class="card-icon">🔗</span>
+          <span class="badge" data-i18n-cat="cs">双端配合</span>
+        </div>
+        <h3>Nation Realm</h3>
+        <div class="zh-name">国家领土系统</div>
+        <p class="desc zh">Purpur 1.21.1 上的大型国家/领土/政府/经济/军事/外交/NPC/可视化地图系统。服务端权威（所有规则、权限、成本、冷却、范围服务端验证），Fabric 客户端提供可选的高精细 2D/3D 地图增强（色盲模式、网络处理）；服务端整合为单个 fat JAR，客户端为单个 mod JAR。需 MySQL 8。</p>
+        <p class="desc en">Large nation/territory/government/economy/military/diplomacy/NPC/visual-map system for Purpur 1.21.1. Server-authoritative (all rules, permissions, costs, cooldowns, ranges validated server-side); optional Fabric client provides high-fidelity 2D/3D map enhancements (colorblind mode, networking). Server packed as a single fat JAR, client as a single mod JAR. Requires MySQL 8.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/nation-realm" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-nation-realm-server" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="cs" data-name="atmos 真实气象系统">
+        <div class="card-top">
+          <span class="card-icon">🔗</span>
+          <span class="badge" data-i18n-cat="cs">双端配合</span>
+        </div>
+        <h3>Atmos</h3>
+        <div class="zh-name">真实气象系统</div>
+        <p class="desc zh">服务端权威的连续大气场 + Fabric 纯客户端渲染，单端口（复用 25565 的 Custom Payload），零外部依赖、零客户端判定。支持局地天气场、七日预报、气旋雷达、红色预警 BossBar、七要素实况栏。未装 mod 的玩家走 L1 降级（原版天气 + 预警），不踢人。</p>
+        <p class="desc en">Server-authoritative continuous atmosphere field + Fabric client-only rendering, single port (Custom Payload over 25565), zero external deps, zero client-side decisions. Features local weather fields, 7-day forecast, cyclone radar, red-alert BossBar, seven-element live display. Players without the mod get L1 fallback (vanilla weather + alerts), never kicked.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/atmos" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-atmos-server" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="cs" data-name="more vehicles 更多载具">
+        <div class="card-top">
+          <span class="card-icon">🔗</span>
+          <span class="badge" data-i18n-cat="cs">双端配合</span>
+        </div>
+        <h3>More Vehicles</h3>
+        <div class="zh-name">更多载具</div>
+        <p class="desc zh">MC Java 1.21.11 双端载具系统：服务端权威物理（矿车编组、可控动力车、基于 Nadal L/V 判据的脱轨、空中/水面/水下共用 6DOF 方程），客户端做输入采集、预测、插值、渲染、HUD。通道 `morevehicles:v1`；未装 Mod 的原版客户端通过 Display 实体降级可见载具。</p>
+        <p class="desc en">Dual-end vehicle system for MC Java 1.21.11: server-authoritative physics (train coupling, powered carts, Nadal L/V derailment criterion, shared 6DOF equations for air/surface/underwater), client handles input, prediction, interpolation, rendering, HUD. Channel `morevehicles:v1`; vanilla clients see degraded vehicles via Display entities.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/MoreVehicles" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-more-vehicles-server" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="cs" data-name="purpurflow 双端信息流优化">
+        <div class="card-top">
+          <span class="card-icon">🔗</span>
+          <span class="badge" data-i18n-cat="cs">双端配合</span>
+        </div>
+        <h3>PurpurFlow</h3>
+        <div class="zh-name">双端信息流优化</div>
+        <p class="desc zh">Purpur 1.21.11 + Fabric 1.21.11 深度协同的**基础设施骨架**（不含游戏玩法）。目标：用更少带宽传更多信息且更稳定。通道 `purpurflow:main`；分层 L0–L6（承载/帧/编码/语义/压缩/控制/兼容），实现合包分片、VarInt/bitfield/字典压缩、快照+delta+脏位图、背压/限速/熔断、握手与重连补偿、vanilla 降级。**协议与骨架实现，需额外部署的服务为零。**</p>
+        <p class="desc en">Infrastructure skeleton (no gameplay) for deep Purpur 1.21.11 + Fabric 1.21.11 cooperation. Goal: transmit more info with less bandwidth, more reliably. Channel `purpurflow:main`; layers L0–L6 (transport/frame/encoding/semantics/compression/control/compat), implementing batching/fragmentation, VarInt/bitfield/dictionary coding, snapshot+delta+dirty bitmap, backpressure/rate limiting/circuit breaking, handshake and reconnect resume, vanilla fallback. **Protocol and skeleton only; zero extra services to deploy.**</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/purpurflow" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-purpurflow-server" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="cs" data-name="ragdoll reactions 布娃娃受击反应">
+        <div class="card-top">
+          <span class="card-icon">🔗</span>
+          <span class="badge" data-i18n-cat="cs">双端配合</span>
+        </div>
+        <h3>Ragdoll Reactions</h3>
+        <div class="zh-name">布娃娃受击反应</div>
+        <p class="desc zh">把 NeoForge 1.21.1 的布娃娃受击模组移植为 Fabric 1.21.11 客户端 + Purpur 1.21.11 服务端插件联动（移植衍生作品）。服务端权威判定（是否触发、伤害、冷却、速度上限、创造判定），客户端做 Verlet 布娃娃表现。触发源：撞墙/被碾/急转/爆炸/近战/弹射物/摔落/API。未装 companion mod 的原版客户端静默降级。当前 M1 骨架，真实渲染待集成测试。</p>
+        <p class="desc en">Port of a NeoForge 1.21.1 ragdoll-on-hit mod into a Fabric 1.21.11 client companion + Purpur 1.21.11 server plugin (derivative work). Server-authoritative decisions (trigger, damage, cooldown, speed clamp, creative check); client renders Verlet ragdoll. Triggers: wall-impact/crush/sharp-turn/explosion/melee/projectile/fall/API. Vanilla clients silently degrade without the companion mod. Currently M1 skeleton; real rendering pending integration tests.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/ragdoll-reactions-fabric-purpur" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-ragdoll-server" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="cat-section" id="cat-client">
+      <div class="cat-head">
+        <h2><span>✨</span> <span class="zh">客户端模组</span><span class="en">Client Mods</span></h2>
+        <p class="zh">纯 Fabric / 基岩客户端模组，无需服务器配合</p>
+        <p class="en">Pure Fabric / Bedrock client mods, no server setup needed</p>
+      </div>
+      <div class="grid">
+      <article class="card" data-cat="client" data-name="canvasmenu 画布式菜单">
+        <div class="card-top">
+          <span class="card-icon">✨</span>
+          <span class="badge" data-i18n-cat="client">客户端模组</span>
+        </div>
+        <h3>CanvasMenu</h3>
+        <div class="zh-name">画布式菜单</div>
+        <p class="desc zh">纯客户端 Fabric mod。把格子菜单改造为一体化画布 UI（四层渲染、圆角/渐变/阴影/九宫格），并内置「指令中心」——9 大分类、31 条内置指令、41 张贴图卡片，左键填入聊天栏（不自动发送）、右键收藏、搜索过滤、三套主题；自带 GitHub Release 自动更新。只改表现层，不破坏多人逻辑。</p>
+        <p class="desc en">Client-only Fabric mod. Transforms grid menus into an integrated canvas UI (four-layer rendering, rounded corners/gradients/shadows/nine-slice) and adds a &quot;Command Center&quot; — 9 categories, 31 built-in commands, 41 texture cards. Left-click fills the chat line (does not auto-send), right-click favorites, search filtering, three themes; includes GitHub Release auto-update. Presentation layer only; multiplayer logic untouched.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/CanvasMenu" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-canvas-menu" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="client" data-name="muoniumplayer next 双端音乐播放器">
+        <div class="card-top">
+          <span class="card-icon">✨</span>
+          <span class="badge" data-i18n-cat="client">客户端模组</span>
+        </div>
+        <h3>MuoniumPlayer Next</h3>
+        <div class="zh-name">双端音乐播放器</div>
+        <p class="desc zh">纯客户端音乐播放器，与服务器完全无关。Java 版为 Fabric 1.21.11 客户端 mod，基岩版为 1.21.130 官方 Add-On；两端各自读本机曲库、各自本机出声。含统一音乐源适配层（本地曲库 + QQ 音乐非官方个人集成）、导入 CLI（ffprobe/OGG 转码/.mcaddon 打包）与歌词系统。</p>
+        <p class="desc en">Client-only music player, completely independent of servers. Java edition is a Fabric 1.21.11 client mod; Bedrock edition is a 1.21.130 official Add-On. Each side reads its own local library and plays audio locally. Includes a unified music-source adapter (local library + unofficial personal QQ Music integration), import CLI (ffprobe/OGG transcode/.mcaddon packing) and a lyrics system.</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/MuoniumPlayer-Next" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-muonium-player" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      <article class="card" data-cat="client" data-name="simple minimap 极简小地图">
+        <div class="card-top">
+          <span class="card-icon">✨</span>
+          <span class="badge" data-i18n-cat="client">客户端模组</span>
+        </div>
+        <h3>Simple Minimap</h3>
+        <div class="zh-name">极简小地图</div>
+        <p class="desc zh">两套彼此独立、功能边界一致的极简小地图完整源码。Java 版为 Fabric 1.21.11 客户端 mod（已构建成功），屏幕角落 2D 角标，只画地形色块 + 玩家图标，已探索/加载区才显示；基岩版为 1.21.130 行为包 + 资源包（脚本模块），33 项离线用例通过。`M` 键打开标记管理（基岩改为 `/simplemap:markers`）。</p>
+        <p class="desc en">Two independent native implementations of a minimal minimap with identical feature scope. Java edition is a Fabric 1.21.11 client mod (build verified): corner 2D minimap drawing only terrain colors + player icon, showing explored/loaded areas. Bedrock edition is a 1.21.130 behavior pack + resource pack (script module) with 33 offline tests passing. `M` opens marker management (Bedrock uses `/simplemap:markers`).</p>
+        <div class="links"><a class="lnk gh" href="https://github.com/ChaosSurvivalProject/simple-minimap" target="_blank" rel="noopener">GitHub</a><a class="lnk mr" href="https://modrinth.com/mod/csp-simple-minimap" target="_blank" rel="noopener">Modrinth</a></div>
+      </article>
+      </div>
+    </section>
+    <div id="noresult" class="noresult" style="display:none">没有找到匹配的项目 / No matching projects</div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="section-title">
+      <h2 class="zh">如何获取</h2><h2 class="en">How to Get</h2>
+    </div>
+    <div class="download-grid">
+      <div class="dcard">
+        <div class="dnum">01</div>
+        <h3 class="zh">下载 JAR</h3><h3 class="en">Download JAR</h3>
+        <p class="zh">前往 Modrinth 项目页下载对应版本。双端项目需分别下载服务端与 Fabric 客户端 JAR。</p>
+        <p class="en">Grab the matching build on Modrinth. For C/S projects, download both the server and Fabric client JAR.</p>
+        <a href="https://modrinth.com/organization/chaossurvivalproject" target="_blank" rel="noopener">Modrinth →</a>
+      </div>
+      <div class="dcard">
+        <div class="dnum">02</div>
+        <h3 class="zh">安装部署</h3><h3 class="en">Install</h3>
+        <p class="zh">服务端插件放入 plugins 文件夹；客户端模组放入 mods 文件夹（需 Fabric Loader + Fabric API）。</p>
+        <p class="en">Server plugins go in <code>plugins/</code>; client mods in <code>mods/</code> (needs Fabric Loader + API).</p>
+        <a href="https://github.com/ChaosSurvivalProject" target="_blank" rel="noopener">README →</a>
+      </div>
+      <div class="dcard">
+        <div class="dnum">03</div>
+        <h3 class="zh">反馈问题</h3><h3 class="en">Report Issues</h3>
+        <p class="zh">遇到问题或有建议？请到对应 GitHub 仓库的 Issues 区反馈，我们会尽快处理。</p>
+        <p class="en">Bug or suggestion? Open an Issue on the project's GitHub repo — we'll respond ASAP.</p>
+        <a href="https://github.com/ChaosSurvivalProject" target="_blank" rel="noopener">GitHub Issues →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="about-inner">
+      <h2 class="zh">关于星穹旅驿</h2><h2 class="en">About CSP</h2>
+      <p class="zh">星穹旅驿（Chaos Survival Project）是一个专注于 Minecraft 服务端与客户端体验的开源开发团队。我们相信好的工具应当免费、透明、可持续。所有项目均在 GitHub 开放源码，欢迎 Star、Fork 与贡献。</p>
+      <p class="en">Chaos Survival Project is an open-source team building Minecraft server &amp; client experiences. We believe great tools should be free, transparent, and sustainable. All projects are open on GitHub — stars, forks and contributions are welcome.</p>
+      <div class="about-links">
+        <a href="https://github.com/ChaosSurvivalProject" target="_blank" rel="noopener">⭐ GitHub 组织</a>
+        <a href="https://modrinth.com/organization/chaossurvivalproject" target="_blank" rel="noopener">📦 Modrinth</a>
+        <a href="https://www.mcmod.cn/" target="_blank" rel="noopener">📖 MC百科</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">🌌 星穹旅驿 · Chaos Survival Project</div>
+  <p class="zh">星穹旅驿出品 · 开源免费 · 欢迎反馈</p>
+  <p class="en">Made by Chaos Survival Project · Open source · Feedback welcome</p>
+  <p class="upd">Last updated 2026-11-29</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
